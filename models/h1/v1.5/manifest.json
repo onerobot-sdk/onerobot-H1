@@ -1,0 +1,65 @@
+{
+  "product": "H1",
+  "version": "1.5",
+  "packageName": "h1_description",
+  "urdf": "urdf/h1.urdf",
+  "urdfSha256": "c2d1c8597f2b04964c307f2de1a8b6684856f5fa446f7072847dca675e6cc125",
+  "links": 50,
+  "joints": 49,
+  "movableJoints": 43,
+  "controllableJoints": 19,
+  "controllableJointNames": [
+    "head_yaw",
+    "head_pitch",
+    "body_lift",
+    "joint1-l",
+    "joint2-l",
+    "joint3-l",
+    "joint4-l",
+    "joint5-l",
+    "joint6-l",
+    "joint7-l",
+    "joint1-r",
+    "joint2-r",
+    "joint3-r",
+    "joint4-r",
+    "joint5-r",
+    "joint6-r",
+    "joint7-r"
+  ],
+  "coupledControls": [
+    {
+      "name": "left_gripper_opening",
+      "label": "左夹爪开合",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "joints": [
+        {
+          "name": "left_gripper_left_finger_joint",
+          "multiplier": -0.0153198293581
+        }
+      ]
+    },
+    {
+      "name": "right_gripper_opening",
+      "label": "右夹爪开合",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "joints": [
+        {
+          "name": "right_gripper_left_finger_joint",
+          "multiplier": -0.0153198293581
+        }
+      ]
+    }
+  ],
+  "download": {
+    "file": "h1_description_v1.5.zip",
+    "sizeBytes": 29349110,
+    "sha256": "2997d7186d138acf002f55c7baf690692e773a9f38a46e3d69cb26069b7b8505"
+  }
+}
